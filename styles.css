@@ -1,0 +1,136 @@
+body {
+  margin: 0;
+  background: #1c1c1c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  background: #1f2937;
+  padding: 40px;
+  height: 70vh;
+  width: 400px;
+  gap: 20px;
+  color: #ffffff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.title {
+  font-size: 2.5rem;
+  margin: 0;
+}
+.light-title {
+  color: #10b981;
+}
+.slogan {
+  margin: 0;
+  font-size: 1rem;
+  color: #d5d4d8;
+}
+.btn-generate {
+  background: #10b981;
+  width: 100%;
+  border-radius: 5px;
+  border: none;
+  padding: 10px 20px;
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 20px;
+}
+.btn-generate:hover {
+  background: #0e9e6e;
+}
+
+hr {
+  width: 100%;
+  border: 0;
+  border-top: 1px solid #374151;
+}
+.password-container {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+}
+
+.btn-copy {
+  box-sizing: border-box;
+  background: #273549;
+  border-radius: 5px;
+  border: none;
+  padding: 12px 14px;
+  cursor: pointer;
+
+  /* deixa os dois iguais e responsivos */
+  flex: 1;
+  max-width: 180px;
+  min-width: 140px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-copy:hover {
+  background: #374151;
+}
+
+#password1,
+#password2 {
+  margin: 0;
+  color: #55f991;
+  font-size: 0.95rem;
+  line-height: 1;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 100%;
+  text-align: center;
+}
+.btn-copy p {
+  pointer-events: none;
+  user-select: none;
+}
+
+//* New features styles */
+.strength-label {
+  font-size: 0.9rem;
+  color: #d5d4d8;
+}
+
+.options-container {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  width: 100%;
+  margin-top: 10px;
+  justify-content:space-between;
+  /* visual consistente com o card */
+  padding: 12px;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  background: rgba(39, 53, 73, 0.35);
+}
+
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #374151;
+  font-size: 1rem;
+  background: #273549;
+  color: #ffffff;
+  outline: none;
+}
+
+select:focus {
+  border-color: #10b981;
+}

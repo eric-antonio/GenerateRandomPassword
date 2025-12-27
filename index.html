@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <h1 class="title">
+        Generate a <br />
+        <span class="light-title">random password</span>
+      </h1>
+      <p class="slogan">Never use an insecure password again.</p>
+
+      <label for="strength" class="strength-label">Password Strength:</label>
+      <div class="options-container">
+        <!-- Length (tamanho da senha) -->
+        <select id="length" name="length" class="length-select">
+          <option value="8">8 Characters</option>
+          <option value="12" selected>12 Characters</option>
+
+          <!-- Estes dois valores (16 e 20) o teu JS interpreta como "Only num" e "Only Symbols" -->
+          <option value="16">Only num</option>
+          <option value="20">Only Symbols</option>
+        </select>
+
+        <!-- Strength (define que tipos de caracteres entram, exceto nos casos especiais acima) -->
+        <select id="strength" name="strength" class="strength-select">
+          <option value="weak">Weak</option>
+          <option value="medium">Medium</option>
+          <option value="strong">Strong</option>
+        </select>
+      </div>
+
+      <button class="btn-generate" onclick="generatePassword()">
+        Generate Password
+      </button>
+      <hr />
+      <div class="password-container">
+        <button class="btn-copy" onclick="copyPassword(this)">
+          <p id="password1"></p>
+        </button>
+        <button class="btn-copy" onclick="copyPassword(this)">
+          <p id="password2"></p>
+        </button>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
